@@ -1,3 +1,4 @@
+//defining variables
 let calNum1, calNum2, operation
 // ADD A FUNCTION CALLED CALCULATE
 function calculate(calNum1,calNum2,operation){
